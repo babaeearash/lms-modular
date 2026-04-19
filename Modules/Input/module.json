@@ -1,0 +1,11 @@
+{
+    "name": "Input",
+    "alias": "input",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Input\\Providers\\InputServiceProvider"
+    ],
+    "files": []
+}
